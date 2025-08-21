@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Yapılacaklar</h1>
+
+    <form id="todo-form" autocomplete="off">
+      <input id="todo-input" name="task" type="text" placeholder="Görev ekle..." required minlength="1" maxlength="200">
+      <button type="submit">Ekle</button>
+    </form>
+
+    <div class="controls">
+      <button id="clear-completed" type="button">Tamamlananları Sil</button>
+    </div>
+
+    <ul id="todo-list" aria-live="polite"></ul>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
